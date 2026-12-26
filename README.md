@@ -4,9 +4,9 @@
 ### Spatial-Ecology-in-R-exam 2026
 #### Molinari Eros
 
-# 📑 Introduction
+# 📑 Study area
 
-   <img src="https://cdn.jsdelivr.net/gh/erosmolinari3-ui/immagini-esame@main/%Maps%of%Sipacate.png" alt="Prima Immagine" width="100%"/>
+<img width="800" height="600" alt="immagini_esame" src="[https://github.com/erosmolinari3-ui/immagini-esame/blob/main/amati.jpeg](https://github.com/erosmolinari3-ui/Image-exam/blob/main/Maps%20of%20Sipacate.jpg)" />
   
 
  > Study area                
