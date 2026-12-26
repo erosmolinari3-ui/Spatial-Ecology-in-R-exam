@@ -3,15 +3,13 @@
 
 ### Spatial-Ecology-in-R-exam 2026
 #### Molinari Eros
+#### In collaboration with Prof Francisco Polancho and Jabel Gomez
 
-# 📑 Study area
-
-<img width="800" height="600" alt="Image_exam" src="https://github.com/erosmolinari3-ui/Image-exam/blob/main/Maps%20of%20Sipacate.jpg"/>
-
-
-
- > Study area                
-
+# 📑 Introduction
+ > Study area
+<img width="800" height="600" alt="Image_exam" src="https://github.com/erosmolinari3-ui/Image-exam/blob/main/Maps%20of%20Sipacate.jpg"/>      
+>[!NOTE]
+> Image made with Google Earth Pro
 Il Mesoamerica è una delle aree più critiche al mondo per studiare il Land Use/Land Cover Change (LULC), specialmente per le dinamiche di deforestazione e di espansione agricola. In Guatemala, l'accelerazione di questi fenomeni e la pressione urbana stanno alterando radicalmente i bacini idrografici lacustri.
 
 # 🎯 Obiettivo
