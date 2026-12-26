@@ -6,9 +6,9 @@
 
 # 📑 Study area
 
-<img width="800" height="600" alt="Image
-  _exam" src="(https://github.com/erosmolinari3-ui/Image-exam/blob/main/Maps%20of%20Sipacate.jpg)" />
-  
+<img width="800" height="600" alt="Image_exam" src="https://github.com/erosmolinari3-ui/Image-exam/blob/main/Maps%20of%20Sipacate.jpg)"/>
+
+
 
  > Study area                
 
