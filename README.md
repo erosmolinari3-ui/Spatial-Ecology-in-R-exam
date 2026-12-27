@@ -19,11 +19,11 @@ Conducted across four sites—La Pampa, El Nance, Bocabarra, and El Paredón Bue
 Is the diversity of the ichthyofauna at Sipacate-Naranjo better explained by mangrove cover (NDVI) or by marine connectivity along the gradient toward the river mouth (species turnover between the inlet and the outlet)?
 ## Hypothesis
 Higher CPUE near the estuary mouth, with greater success using trammel nets and cast nets. Larger sizes are expected near the estuary mouth, as the estuarine area serves as a nursery and a "fattening" (growth) zone.
-# 🛰️ Dataset e Finestra Temporale
+# 🛰️ Dataset and temporal assest
+- Data where collected in the Sipacate - Naranjo park from july 2026 to november 2026 thanks to the collaboration of Wildlife Conservation Society WCS of Guatemala
+- from may to november in this tropical area is identified as rainy season
 
-Il tipo di satellite usato è Landsat 8 in Google Earth Engine (GEE) (Modello Collection 2, Level 2 - Surface Reflectance).
-
-[Landsat 8 su Google Earth Engine](https://code.earthengine.google.com/?scriptPath=Examples%3ADatasets%2FLANDSAT%2FLANDSAT_LC08_C02_T1&hl=it)
+[Sentinel 2 example in Google Earth Engine]([https://code.earthengine.google.com/?scriptPath=Examp%3ADatasets%2FLANDSAT%2FLANDSAT_LC08_C02_T1&hl=it](https://code.earthengine.google.com/?scriptPath=Examples%3ADatasets%2FCOPERNICUS%2FCOPERNICUS_S2_SR_HARMONIZED&hl=it))
 
 >[!NOTE]
 > Il codice JavaScript utilizzato è [QUESTO](https://github.com/erosmolinari3-ui/CODICE-RICERCA-IN-LANDSAT/blob/main/README.md)
