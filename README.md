@@ -6,6 +6,9 @@
 #### In collaboration with Prof Francisco Polancho and Jabel Gomez
 
 # 📑 Introduction
+
+Conducted across four sites—La Pampa, El Nance, Bocabarra, and El Paredón Buena Vista—this study uses artisanal fishing effort to compare ichthyofauna assemblages across locations, including contrasts between invasive and native catches to assess population maintenance in Sipacate-Naranjo National Park, Guatemala.
+
  > Study area
 <img width="800" height="600" alt="Image_exam" src="https://github.com/erosmolinari3-ui/Image-exam/blob/main/Maps%20of%20Sipacate.jpg"/>
 
