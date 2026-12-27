@@ -25,26 +25,86 @@ Higher CPUE near the estuary mouth, with greater success using trammel nets and 
 
 [Sentinel 2 example in Google Earth Engine]([https://code.earthengine.google.com/?scriptPath=Examp%3ADatasets%2FLANDSAT%2FLANDSAT_LC08_C02_T1&hl=it](https://code.earthengine.google.com/?scriptPath=Examples%3ADatasets%2FCOPERNICUS%2FCOPERNICUS_S2_SR_HARMONIZED&hl=it))
 
->[!NOTE]
-> Il codice JavaScript utilizzato è [QUESTO](https://github.com/erosmolinari3-ui/CODICE-RICERCA-IN-LANDSAT/blob/main/README.md)
+# 💻 Code analysis and project development in R
 
-Le immagini sono state prese dall’ 1 agosto al 31 dicembre degli anni indicati
-
-Motivazione ecologica : coincide con i picchi storici di fioritura algale e cianobatterica nelle aree di studio (Rejmánková et al.), garantendo al contempo le condizioni di stabilità atmosferica necessarie per l'acquisizione di immagini satellitari ottiche prive di copertura nuvolosa. 
-
-# 💻 Analisi codice e sviluppo del progetto in R
-
->[!NOTE]
->Per motivi di chiarezza e di impatto grafico l'analisi metodologica viene sviluppata qui in Github nel dettaglio sul Lago di Atitlán e successivamente applicata in ottica comparativa al Lago di Amatitlán, offrendo così un duplice scenario di risposta ecologica (lago profondo vs lago poco profondo) agli impatti del LULC e di fioritura algale.
-
-caricamento librerie e dei dati
+library charge
 ``` r
-library(terra)      # analisi delle immagini satellitari (raster)
-library(imageRy)    # visualizzazione delle immagini satellitari  
-library(viridis)    # editing delle palette di colori
-library(RColorBrewer)  # editing delle palette di colori per scale di colori per daltonismo
-library(ggplot2) # per creare grafici 
+library(terra)
+library(imageRy)
+library(readxl)
+library(dplyr)
+library(tidyr)
+library(stringr)
+library(ggplot2)
+library(vegan)
+library(viridis)
+library(spatstat)
 ```
+aboundance analysis:
+``` r
+# 8.1 Coordinate GPS dei siti (in gradi decimali, EPSG:4326)
+coords_punti <- tibble::tribble(
+  ~punto,        ~lon,       ~lat,
+  "Pampa",       -91.134242, 13.921360,
+  "El Nance",    -91.114217, 13.920797,
+  "Bocabarra",   -91.087583, 13.918905,
+  "Parcela 1",   -91.074325, 13.922290,
+)
+
+# 8.2 Riepilogo abbondanza e biomassa per sito + join con coordinate
+dens_df <- df %>%
+  filter(!arte %in% c("Extra")) %>%
+  group_by(punto) %>%
+  summarise(
+    abbondanza = n(),
+    biomassa_gr = sum(peso_gr, na.rm = TRUE),
+    .groups = "drop"
+  ) %>%
+  left_join(coords_punti, by = "punto") %>%
+  filter(!is.na(lon), !is.na(lat))
+
+# 8.3 Finestra spaziale (owin) basata sull'estensione del raster sipa (o sui punti)
+ext_sipa <- ext(sipa)
+win <- owin(
+  xrange = c(ext_sipa[1], ext_sipa[2]),
+  yrange = c(ext_sipa[3], ext_sipa[4])
+)
+
+# 8.4 Creazione oggetto ppp (Point Pattern) con pesi = abbondanza e biomassa
+ppp_abb <- ppp(
+  x = dens_df$lon,
+  y = dens_df$lat,
+  window = win,
+  marks = dens_df$abbondanza
+)
+
+# 8.5 Mappa di densità (Kernel Density pesata per abbondanza)
+# sigma controlla lo smoothing (in gradi decimali; 0.01 ~ 1.1 km)
+dmap_abb <- density(ppp_abb, weights = marks(ppp_abb), sigma = 0.01)
+
+# Palette colori (come in 1 Population density.R)
+cl <- colorRampPalette(c("blue", "cyan", "yellow", "red"))(100)
+
+# Plot singolo: densità + punti campionati
+plot(dmap_abb, main = "Capture density (aboundance) - Sipacate-Naranjo", col = cl)
+points(ppp_abb, pch = 19, cex = 1.2, col = "black")
+text(dens_df$lon, dens_df$lat, labels = dens_df$punto, pos = 3, cex = 0.85, font = 2)
+
+# 8.6 Confronto multiframe (2 righe, 1 colonna): Abbondanza vs NDVI (da sipa)
+# Nota: verifica quali bande sono Red (B4) e NIR (B8) in sipacateE.tif
+ndvi <- (sipa[["B8"]] - sipa[["B4"]]) / (sipa[["B8"]] + sipa[["B4"]])
+
+par(mfrow = c(1, 2))
+plot(ndvi, main = "NDVI - Sipacate-Naranjo", col = viridis(100))
+points(dens_df$lon, dens_df$lat, pch = 19, col = "red", cex = 1.1)
+
+plot(dmap_abb, main = "Capture density (aboundance) - Sipacate-Naranjo", col = cl)
+points(ppp_abb, pch = 19, cex = 1.1, col = "black")
+par(mfrow = c(1, 1)) # ripristina layout singolo
+```
+
+<img width="1000" height="800" alt="Image_exam" src="https://github.com/erosmolinari3-ui/Image-exam/blob/main/relation%20ndvi%20and%20aboundace.jpeg"/>
+
 
 Importazione dei dati tramite `setwd()`:
 ``` r
