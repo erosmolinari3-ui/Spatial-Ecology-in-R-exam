@@ -103,7 +103,7 @@ points(ppp_abb, pch = 19, cex = 1.1, col = "black")
 par(mfrow = c(1, 1)) # ripristina layout singolo
 ```
 
-<img width="2000" height="800" alt="Image_exam" src="https://github.com/erosmolinari3-ui/Image-exam/blob/main/relation%20ndvi%20and%20aboundace.jpeg"/>
+<img width="1000" height="600" alt="Image_exam" src="https://github.com/erosmolinari3-ui/Image-exam/blob/main/relation%20ndvi%20and%20aboundace.jpeg"/>
 
 
 Importazione dei dati tramite `setwd()`:
