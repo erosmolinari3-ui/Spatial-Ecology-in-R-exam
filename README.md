@@ -7,7 +7,7 @@
 
 # 📑 Introduction
 
-Conducted across four sites—La Pampa, El Nance, Bocabarra, and El Paredón Buena Vista—this study uses artisanal fishing effort to compare ichthyofauna assemblages across locations, including contrasts between invasive and native catches to assess population maintenance in Sipacate-Naranjo National Park, Guatemala.
+Conducted across four sites—La Pampa, El Nance, Bocabarra, and El Paredón Buena Vista—this study uses artisanal fishing effort to compare ichthyofauna assemblages across locations, to assess population maintenance in Sipacate-Naranjo National Park, Guatemala.
 
  > Study area
 <img width="800" height="600" alt="Image_exam" src="https://github.com/erosmolinari3-ui/Image-exam/blob/main/Maps%20of%20Sipacate.jpg"/>
@@ -15,19 +15,10 @@ Conducted across four sites—La Pampa, El Nance, Bocabarra, and El Paredón Bue
 >[!NOTE]
 > Image made with Google Earth Pro
 
-Il Mesoamerica è una delle aree più critiche al mondo per studiare il Land Use/Land Cover Change (LULC), specialmente per le dinamiche di deforestazione e di espansione agricola. In Guatemala, l'accelerazione di questi fenomeni e la pressione urbana stanno alterando radicalmente i bacini idrografici lacustri.
-
-# 🎯 Obiettivo
-L'obiettivo di questo studio è analizzare il cambiamento di land use change e di bloom algale in zone lagunari, aree critiche del paese che in questi ultimi anni hanno subito varie trasformazioni dovute all'antropizzazione. Verrà verificato in seguito, se presente, una relazione tra LULC e fenomeni di eutrofizzazione acquatica, tutto questo  in un orizzonte temporale di 10 anni ($2015 \rightarrow 2020 \rightarrow 2025$), con campionamenti a cadenza quinquennale. Inoltre verrà verificata la relazione tra distanza dalla costa ed intensità di fioritura algale, questo per verificare se il fenomeno possa essere relazionato a rilasci nell'area di nutrienti derivati da liscivazioni del terreno o da immissioni esterne inquinanti.
-
-# 🔬 Approccio Comparativo: Lago Profondo vs Lago Poco Profondo
-
-La metodologia viene sviluppata in parallelo su due sistemi lacustri con caratteristiche morfometriche e risposte ecologiche opposte:
-
-Lago di Atitlán: Un lago profondo di origine vulcanica (oligotrofico, ma in transizione verso condizioni mesotrofiche a causa di pressioni diffuse tra cui turismo ed antropizzazione).
-
-Lago di Amatitlán: Un lago pur sempre di origine vulcanica, ma poco profondo (iper-eutrofico, soggetto a un forte carico di nutrienti puntiformi e diffusi provenienti dall'area metropolitana di Città del Guatemala).
-
+# 🎯 Objective: main question
+Is the diversity of the ichthyofauna at Sipacate-Naranjo better explained by mangrove cover (NDVI) or by marine connectivity along the gradient toward the river mouth (species turnover between the inlet and the outlet)?
+## Hypothesis
+Higher CPUE near the estuary mouth, with greater success using trammel nets and cast nets. Larger sizes are expected near the estuary mouth, as the estuarine area serves as a nursery and a "fattening" (growth) zone.
 # 🛰️ Dataset e Finestra Temporale
 
 Il tipo di satellite usato è Landsat 8 in Google Earth Engine (GEE) (Modello Collection 2, Level 2 - Surface Reflectance).
