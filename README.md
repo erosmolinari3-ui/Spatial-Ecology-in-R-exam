@@ -100,7 +100,7 @@ print(p_nmds)
 perm <- adonis2(comm_hell ~ punto + arte, data = meta, method = "bray", permutations = 999)
 print(perm)
 ``` 
-<img width="800" height="600" alt="Image_exam" src="https://github.com/erosmolinari3-ui/Image-exam/blob/main/NMDS.jpg"/>
+<img width="800" height="600" alt="Image_exam" src="https://github.com/erosmolinari3-ui/Image-exam/blob/main/NMDS.jpeg"/>
 
 aboundance analysis:
 ``` r
