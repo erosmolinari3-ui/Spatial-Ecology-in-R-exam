@@ -53,13 +53,8 @@ file_path <- "Base de datos .xlsx"
 raw <- read_excel(file_path, sheet = "Base de datos total")
 verifichiamo un'immagine preliminare con le bande True colors (colori reali):
 ``` 
+Raster analysis (NDVI and MNDWI) da fare
 
-``` r
-im.multiframe(1,2)
-im.plotRGB(lago15, r=3, g=2, b=1)
-im.plotRGB(lago25, r=3, g=2, b=1)
-
-```
 Multivariate analysis (PCA,NMDS,PERMANOVA)
 ``` r
 set.seed(42)
@@ -102,7 +97,7 @@ print(perm)
 ``` 
 <img width="800" height="600" alt="Image_exam" src="https://github.com/erosmolinari3-ui/Image-exam/blob/main/NMDS.jpeg"/>
 
-aboundance analysis:
+Aboundance analysis:
 ``` r
 # 8.1 Coordinate GPS dei siti (in gradi decimali, EPSG:4326)
 coords_punti <- tibble::tribble(
@@ -170,4 +165,4 @@ par(mfrow = c(1, 1)) # ripristina layout singolo
 # 📊 Results and Discussion
 
 
-Rejmánková, E., et al. Spatiotemporal dynamics of cyanobacterial blooms in Lake Atitlán, Guatemala. (Ecological Applications).
+# 🫂 Citations:
